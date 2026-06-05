@@ -1,0 +1,244 @@
+body {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  display: block;
+  background-image: url(images/Saturn.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.container {
+  display: grid;
+  height: 100vh;
+  min-height: 100vh;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: 1fr 1fr 1fr 1fr 0.25fr;
+  gap: 5px 5px;
+  grid-auto-flow: row;
+  color: antiquewhite;
+}
+
+a {
+  color: rgb(255, 145, 0);
+  text-decoration: none;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.99);
+}
+
+.one-1 {
+  grid-area: 1 / 1 / 2 / 4;
+  /*  border: gold 2px solid; */
+  font-size: 32px;
+  font-weight: 600;
+  text-align: center;
+  place-content: center;
+  padding: 5px 15px 5px;
+}
+
+.one-2 {
+  grid-area: 1 / 4 / 1 / 10;
+  /*  border: rgb(81, 255, 0) 2px solid; */
+  font-size: 55px;
+    font-weight: 600;
+  text-align: center;
+  place-content: center;
+}
+
+.one-3 {
+  grid-area: 1 / 10 / 1 / 13;
+  /*  border: gold 2px solid; */
+  font-size: 45px;
+    font-weight: 575;
+  text-align: center;
+  place-content: center;
+  padding: 10px 5px 5px
+}
+
+.one-4 {
+  grid-area: 2 / 1 / 5 / 3;
+  /* border: rgb(255, 0, 0) 2px solid; */
+  font-size: 50px;
+   font-weight: 700;
+  text-align: center;
+  place-content: center;
+   padding: 5px 15px 5px;
+}
+
+.one-5 {
+  grid-area: 2 / 3 / 4 / 11;
+  /*  border: gold 2px solid; */
+  font-size: 60px;
+  font-weight: 600;
+  text-align: center;
+  place-content: center;
+}
+
+.one-6 {
+  grid-area: 2 / 11 / 5 / 13;
+  /*  border: rgb(255, 0, 0) 2px solid; */
+  font-size: 45px;
+    font-weight: 600;
+  text-align: center;
+  place-content: center;
+  padding-right: 40px
+}
+
+.one-7 {
+  grid-area: 4 / 3 / 5 / 7;
+/*  border: rgb(0, 26, 255) 2px solid; */ 
+  font-size: 31px;
+  font-weight: 900;
+  text-align: center;
+  place-content: center;
+}
+
+.one-8 {
+  grid-area: 4 / 7 / 5 / 11;
+/*  border: rgb(0, 26, 255) 2px solid; */
+  font-size: 30px;
+  font-weight: 900;
+  text-align: center;
+  place-content: center;
+}
+
+.one-9 {
+  grid-area: 5 / 1 / 6 / 5;
+  /*  border: rgb(255, 0, 234) 2px solid; */
+}
+
+.one-10 {
+  grid-area: 5 / 5 / 6 / 9;
+  /*  border: rgb(255, 0, 234) 2px solid; */
+  font-size: 20px;
+  text-align: center;
+  place-content: center;
+}
+
+.one-11 {
+  grid-area: 5 / 9 / 6 / 13;
+  /*  border: rgb(255, 0, 234) 2px solid; */
+}
+
+div.one-1.item a {
+  color: rgb(251, 255, 0);
+}
+div.one-2.item a {
+  color: rgb(255, 0, 0);
+}
+div.one-3.item a {
+  color: rgb(251, 255, 0);
+}
+div.one-4.item a {
+  color: rgb(9, 255, 0);
+}
+div.one-5.item a {
+  color: rgb(49, 248, 255);
+}
+div.one-6.item a {
+  color: rgb(9, 255, 0);
+}
+div.one-7.item a {
+  color: rgb(240, 193, 255);
+}
+div.one-8.item a {
+  color: rgb(240, 193, 255);
+}
+div.one-10.item {
+  color: rgb(255, 230, 0);
+}
+
+@media (max-width: 56em) {
+  .container {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    height: auto;
+    min-height: 100vh;
+  }
+  .one-1 {
+    grid-area: auto / 1 / auto / 3;
+  }
+  .one-2 {
+    grid-area: auto / 1 / auto / 2;
+    font-size: 40px;
+  }
+  .one-3 {
+    grid-area: auto / 2 / auto / 3;
+  }
+  .one-4 {
+    grid-area: auto / 1 / auto / 3;
+    font-size: 40px;
+  }
+  .one-5 {
+    grid-area: auto / 1 / auto / 3;
+    font-size: 40px;
+  }
+
+  .one-6 {
+    grid-area: auto / 1 / auto / 2;
+    font-size: 37px;
+  }
+  .one-7 {
+    grid-area: auto / 2 / auto / 3;
+  }
+  .one-8 {
+    grid-area: 7 / 1 / 8 / 3;
+  }
+.one-9 {
+    grid-area: auto / 2 / auto / 4;
+  }
+  .one-10 {
+    grid-area: auto / 1 / auto / 3;
+  }
+  .one-11 {
+    grid-area: auto / 1 / auto / 3;
+  }
+  .one-12 {
+    grid-area: auto / 1 / auto / 3;
+  }}
+
+
+@media (max-width: 42em) {
+  .container {
+    grid-template-columns: 1fr;
+    height: auto;
+    min-height: 100vh;
+  }
+  .one-1 {
+    grid-column: 1 / 4;
+  }
+  .one-2 {
+    grid-column: 1 / 4;
+    font-size: 38px;
+  }
+  .one-3 {
+    grid-column: 1 / 4;
+  }
+  .one-4 {
+    grid-column: 1 / 4;
+  }
+  .one-5 {
+    grid-column: 1 / 4;
+  }
+  .one-6 {
+    grid-column: 1 / 4;
+  }
+  .one-7 {
+    grid-column: 1 / 4;
+  }
+  .one-8 {
+    grid-column: 1 / 4;
+  }
+  .one-9 {
+    grid-column: 1 / 4;
+  }
+  .one-10 {
+    grid-column: 1 / 4;
+  }
+  .one-11 {
+    grid-column: 1 / 4;
+  }
+  .one-12 {
+    grid-column: 1 / 4;
+  }
+}
